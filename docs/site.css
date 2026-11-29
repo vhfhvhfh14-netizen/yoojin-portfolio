@@ -311,3 +311,10 @@ img.ph.thumb { display: block; height: auto; padding: 0; object-fit: cover; back
 @media (min-width: 768px) { .shot-wrap { border-radius: 24px; } }
 .shot-wrap > .shot { border-radius: 0; }
 .shot-video { position: absolute; object-fit: cover; border-radius: calc(var(--r) / 1140 * 100cqi); background: #fff; }
+/* Widget editor: Figma panels as images */
+.case-editor .sec > .shot, .case-editor .duo-item > .shot { border-radius: 16px; background: #f1f3f5; }
+.duo-item > .shot, .duo-item > .shot-wrap { margin-bottom: 32px; }
+@media (min-width: 768px) {
+  .case-editor .sec > .shot, .case-editor .duo-item > .shot { border-radius: 24px; }
+  .duo-item > .shot, .duo-item > .shot-wrap { margin-bottom: 36px; }
+}
