@@ -306,3 +306,8 @@ img.ph.thumb { display: block; height: auto; padding: 0; object-fit: cover; back
   .sec.split > .shot { width: min(60%, 500px); margin-left: auto; margin-right: auto; }
 }
 .home-title b { font-weight: 600; }
+/* Image panel with screen-recording videos overlaid at their Figma positions */
+.shot-wrap { position: relative; overflow: hidden; container-type: inline-size; border-radius: 16px; }
+@media (min-width: 768px) { .shot-wrap { border-radius: 24px; } }
+.shot-wrap > .shot { border-radius: 0; }
+.shot-video { position: absolute; object-fit: cover; border-radius: calc(var(--r) / 1140 * 100cqi); background: #fff; }
