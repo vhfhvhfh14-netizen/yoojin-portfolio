@@ -321,7 +321,7 @@ img.ph.thumb { display: block; height: auto; padding: 0; object-fit: cover; back
 /* Widget tab: Figma split sections are 500 image + 40 gap + 600 text */
 @media (min-width: 1024px) { .case-tab .split { grid-template-columns: 500fr 600fr; } }
 /* Cropped (zoomed) video regions and solid covers drawn over videos, positioned from Figma */
-.shot-crop { position: absolute; overflow: hidden; border-radius: calc(var(--r) / 1140 * 100cqi); background: #fff; }
+.shot-crop { position: absolute; overflow: hidden; border-radius: calc(var(--r) / 1140 * 100cqi); background: #fff; box-shadow: 0 0 calc(20 / 1140 * 100cqi) rgba(41, 57, 74, .37); }
 .shot-crop > video { position: absolute; max-width: none; object-fit: fill; }
 .shot-cover { position: absolute; background: #eeedf0; }
 /* Two panels stacked inside one section */
