@@ -425,3 +425,6 @@ p, li, dd { text-wrap: pretty; }
 @media (max-width: 1299px) { .br-xl { display: none; } }
 @media (min-width: 1024px) { .page.case-save .sec-results .lesson-b .caption + .body { margin-top: 27px; } }
 @media (min-width: 768px) { .page.case-editor .header .specs, .page.case-save .header .specs { column-gap: 56px; } }
+@media (min-width: 768px) { .page.case-ds .header h1 { line-height: 80px; } }
+.card-title.g6 { gap: 6px; }
+@media (min-width: 1024px) { .page.case-ds .header + .sec { margin-top: 23px; } }
