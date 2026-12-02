@@ -335,8 +335,7 @@ p, li, dd { text-wrap: pretty; }
 @media (max-width: 1023px) { .br-lg { display: none; } }
 .nowrap { white-space: nowrap; }
 /* Case-page header per Figma: 712 column, 67 top/bottom, h1→body 30, body→specs 45, 27 to first panel */
-.page.case-editor .header .body p, .page.case-save .header .body p { font-weight: 500; }
-.page.case-editor .header strong, .page.case-save .header strong { font-weight: 700; }
+.page.case-editor .header .body p, .page.case-save .header .body p { font-weight: 400; }
 @media (min-width: 768px) {
   .page.case-editor .header, .page.case-save .header { max-width: 776px; padding: 67px 32px; }
   .page.case-editor .header h1, .page.case-save .header h1 { line-height: 78px; padding-bottom: 30px; }
