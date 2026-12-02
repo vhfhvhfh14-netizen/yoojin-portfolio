@@ -344,38 +344,84 @@ p, li, dd { text-wrap: pretty; }
 }
 @media (min-width: 1024px) { .page.case-editor .header .body, .page.case-save .header .body { margin-right: -6px; } }
 
-/* 2026-12 Figma sync: Home hero / Resume */
+/* 2026-12 Figma sync: Home / About / Resume */
 .gnb a[aria-current="page"] { font-weight: 500; }
+
+/* Home */
 .home-title { font-weight: 700; line-height: 1.5; }
-.home-sub { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 12px; }
-.home-sub .home-profile { margin-top: 0; font-size: 16px; font-weight: 400; line-height: 1.56; }
-.home-sub .more-link { margin-left: 0; font-size: 15px; line-height: 18px; }
+.home-sub { margin-top: 16px; }
+.home-sub .home-profile { margin-top: 0; padding-left: 27px; font-size: 16px; font-weight: 400; line-height: 1.56; color: rgba(33,33,33,.75); max-width: none; }
+.home-sub .more-link { display: block; width: fit-content; margin: 12px 0 0; font-size: 15px; line-height: 18px; }
+.group-title { padding: 19px 0 30px; line-height: 27px; }
+.site-foot { padding: 28px 0; line-height: 15px; }
 @media (min-width: 768px) {
   .home-hero { padding: 0 0 60px; }
   .home-sub { margin-top: 18px; }
-  .home-sub .home-profile { font-size: 18px; max-width: none; }
+  .home-sub .home-profile { font-size: 18px; }
+  .page-home, .page-about, .page-resume { padding-bottom: 64px; }
 }
+
+/* About */
+.page-about .header .caption, .page-resume .header .caption { line-height: 23px; padding-bottom: 10px; }
+.page-about .header h1, .page-resume .header h1 { line-height: 80px; }
+.page-about .header h1 { padding-bottom: 26px; }
+.page-about .sec-text { padding: 40px 0; }
+.page-about .sec-text .caption { line-height: 23px; padding-bottom: 11px; }
+.page-about .sec-text h2 { line-height: 30px; padding-bottom: 12px; }
+.page-about .sec-text .body p { margin: 0; line-height: 27px; }
+.page-about .sec-text .body p + p { margin-top: 17px; }
+.page-about .foot { padding: 6px 32px; line-height: 16px; }
+@media (min-width: 768px) {
+  .page-about .header { padding: 67px 32px 55px; }
+  .page-about .sec-text { padding: 59px 32px; }
+}
+
+/* Resume */
 .resume { padding-bottom: 0; }
 .resume-sec { padding-bottom: 40px; }
 .resume-h { padding: 6px 0; line-height: 36px; margin-bottom: 10px; }
 .resume-item { padding: 32px 0 40px; }
 .resume-item:last-child { border-bottom: 0; }
-.resume-item h3 { font-weight: 700; line-height: 1.5; }
+.resume-sec:first-child .resume-item:last-child { border-bottom: 1px solid rgba(0,0,0,.1); }
+.resume-item h3 { font-weight: 700; line-height: 26px; }
 .resume-edu .resume-item h3 { font-weight: 600; }
+.resume-period, .resume-role { line-height: 26px; }
 .resume-role { margin-top: 4px; }
-.resume-period, .resume-role { line-height: 1.8; }
 .resume-work { list-style: none; padding-left: 0 !important; margin-top: 40px !important; }
-.resume-work li + li { margin-top: 12px; }
-.rw-t { font-size: 15px; font-weight: 500; line-height: 1.8; }
-.rw-d { margin-top: 2px; font-size: 14px; font-weight: 400; line-height: 1.8; }
+.resume-work > li + li { margin-top: 12px !important; }
+.rw-t { font-size: 15px; font-weight: 500; line-height: 27px; }
+.resume-item .rw-d { list-style: none; padding-left: 0; margin-top: 2px; font-size: 14px; font-weight: 400; line-height: 25.5px; color: rgba(33,33,33,.68); }
+.rw-d li { position: relative; padding-left: 21px; margin: 0 !important; }
+.rw-d li::before { content: ""; position: absolute; left: 8px; top: 11px; width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
 .resume-compact .resume-list { padding: 32px 0 40px; }
 .resume-compact .resume-item { padding: 14px 0; }
 .resume-skills .resume-item { padding: 24px 0; align-items: center; }
-.resume-skills .resume-item p { font-size: 15px; }
+.resume-skills .resume-item div p { font-size: 15px; line-height: 27px; }
+.page-resume .foot { padding: 4px 32px 0; line-height: 16px; }
 @media (min-width: 768px) {
   .resume-item { grid-template-columns: 113px 1fr; gap: 4px 80px; }
   .page-resume .header { padding: 67px 32px 80px; }
-  .page-resume .header .caption { padding-bottom: 10px; }
   .page-resume .header h1 { padding-bottom: 13px; }
   .page-resume .header .info-list { margin-top: 33px; }
 }
+/* Case hero: Figma hero is 1240 wide while sections are 1140 */
+@media (min-width: 1024px) {
+  .page.case-editor > .hero-shot, .page.case-save > .hero-shot { width: calc(100% * 1240 / 1140); max-width: none; margin-left: calc(-50% / 1140 * 100); }
+}
+/* Case sections at desktop: Figma Script = Title(caption +11 + h2) +27 + body; image +40 text; text box heights per Figma */
+@media (min-width: 1024px) {
+  .page.case-editor .header + .sec { margin-top: 103px; }
+  .page.case-editor .sec .sec-text, .page.case-save .sec .sec-text { padding-top: 40px; }
+  .page.case-editor .sec.split .sec-text, .page.case-save .sec.split .sec-text { padding-top: 0; }
+  .page.case-editor .sec-text .caption, .page.case-save .sec-text .caption,
+  .page.case-editor .duo-item .caption, .page.case-save .duo-item .caption { height: 15px; padding-bottom: 0; margin-bottom: 11px; }
+  .page.case-editor .caption.c23, .page.case-save .caption.c23 { height: 23px; }
+  .page.case-editor .sec-text h2, .page.case-save .sec-text h2,
+  .page.case-editor .duo-item h2, .page.case-save .duo-item h2 { height: 30px; padding-bottom: 0; margin-bottom: 27px; }
+  .page.case-editor h2.h24, .page.case-save h2.h24 { height: 24px; }
+  .duo-item > .shot, .duo-item > .shot-wrap { margin-bottom: 40px; }
+}
+/* Figma manual line breaks inside narrow (duo/split) text columns: only at full 1140 layout */
+@media (max-width: 1299px) { .br-xl { display: none; } }
+@media (min-width: 1024px) { .page.case-save .sec-results .lesson-b .caption + .body { margin-top: 27px; } }
+@media (min-width: 768px) { .page.case-editor .header .specs, .page.case-save .header .specs { column-gap: 56px; } }
