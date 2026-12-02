@@ -343,3 +343,39 @@ p, li, dd { text-wrap: pretty; }
   .page.case-editor .header + .sec, .page.case-save .header + .sec { margin-top: 27px; }
 }
 @media (min-width: 1024px) { .page.case-editor .header .body, .page.case-save .header .body { margin-right: -6px; } }
+
+/* 2026-12 Figma sync: Home hero / Resume */
+.gnb a[aria-current="page"] { font-weight: 500; }
+.home-title { font-weight: 700; line-height: 1.5; }
+.home-sub { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 12px; }
+.home-sub .home-profile { margin-top: 0; font-size: 16px; font-weight: 400; line-height: 1.56; }
+.home-sub .more-link { margin-left: 0; font-size: 15px; line-height: 18px; }
+@media (min-width: 768px) {
+  .home-hero { padding: 0 0 60px; }
+  .home-sub { margin-top: 18px; }
+  .home-sub .home-profile { font-size: 18px; max-width: none; }
+}
+.resume { padding-bottom: 0; }
+.resume-sec { padding-bottom: 40px; }
+.resume-h { padding: 6px 0; line-height: 36px; margin-bottom: 10px; }
+.resume-item { padding: 32px 0 40px; }
+.resume-item:last-child { border-bottom: 0; }
+.resume-item h3 { font-weight: 700; line-height: 1.5; }
+.resume-edu .resume-item h3 { font-weight: 600; }
+.resume-role { margin-top: 4px; }
+.resume-period, .resume-role { line-height: 1.8; }
+.resume-work { list-style: none; padding-left: 0 !important; margin-top: 40px !important; }
+.resume-work li + li { margin-top: 12px; }
+.rw-t { font-size: 15px; font-weight: 500; line-height: 1.8; }
+.rw-d { margin-top: 2px; font-size: 14px; font-weight: 400; line-height: 1.8; }
+.resume-compact .resume-list { padding: 32px 0 40px; }
+.resume-compact .resume-item { padding: 14px 0; }
+.resume-skills .resume-item { padding: 24px 0; align-items: center; }
+.resume-skills .resume-item p { font-size: 15px; }
+@media (min-width: 768px) {
+  .resume-item { grid-template-columns: 113px 1fr; gap: 4px 80px; }
+  .page-resume .header { padding: 67px 32px 80px; }
+  .page-resume .header .caption { padding-bottom: 10px; }
+  .page-resume .header h1 { padding-bottom: 13px; }
+  .page-resume .header .info-list { margin-top: 33px; }
+}
