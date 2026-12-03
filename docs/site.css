@@ -427,7 +427,7 @@ p, li, dd { text-wrap: pretty; }
 @media (min-width: 768px) { .page.case-editor .header .specs, .page.case-save .header .specs { column-gap: 56px; } }
 @media (min-width: 768px) { .page.case-ds .header h1 { line-height: 80px; } }
 .card-title.g6 { gap: 6px; }
-@media (min-width: 1024px) { .page.case-ds .header + .sec { margin-top: 23px; } }
+@media (min-width: 1024px) { .page.case-ds .header + .sec { margin-top: 22px; } }
 
 /* About (Figma 1682:101085): blocks 800w pad 32; title gap 10, title→sub 26, sub→sub 26, h2→body 12 */
 .about-block { padding: 32px 0 48px; }
@@ -466,3 +466,7 @@ p, li, dd { text-wrap: pretty; }
 .resume-item .rw-d:has(> li:nth-child(2)) { padding-bottom: .6px; }
 .resume-item .rw-d:has(> li:nth-child(3)) { padding-bottom: .4px; }
 @media (min-width: 768px) { .page-resume .header .lead { padding-bottom: .75px; } }
+/* Design system page (Figma 2112:51512): section starts 27 below header box, divider 121 tall */
+@media (min-width: 1024px) {
+  .page.case-ds .exp-divider { padding-top: 49px; }
+}
