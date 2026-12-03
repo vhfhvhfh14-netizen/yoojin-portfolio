@@ -457,5 +457,5 @@ p, li, dd { text-wrap: pretty; }
 .about-sub p { font-weight: 400; }
 @media (min-width: 768px) {
   .page-about .about-block, .page-about .foot { max-width: 1000px; }
-  .page-about .about-block { padding-left: 0; padding-right: 0; }
+  .page-about .about-block { padding-left: 16px; padding-right: 16px; }
 }
