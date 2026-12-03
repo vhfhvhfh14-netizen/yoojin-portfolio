@@ -428,3 +428,17 @@ p, li, dd { text-wrap: pretty; }
 @media (min-width: 768px) { .page.case-ds .header h1 { line-height: 80px; } }
 .card-title.g6 { gap: 6px; }
 @media (min-width: 1024px) { .page.case-ds .header + .sec { margin-top: 23px; } }
+
+/* About (Figma 1682:101085): blocks 800w pad 32; title gap 10, title→sub 26, sub→sub 26, h2→body 12 */
+.about-block { padding: 32px 0 48px; }
+.about-block .caption { line-height: 23px; padding-bottom: 10px; }
+.about-h { font-size: 32px; font-weight: 700; line-height: 1.4; }
+.about-sub { margin-top: 26px; }
+.about-sub h3 { font-size: 20px; font-weight: 600; line-height: 30px; padding-bottom: 12px; }
+.about-sub p { font-size: 15px; font-weight: 500; line-height: 27px; text-wrap: pretty; }
+@media (min-width: 768px) {
+  .page-about { padding-bottom: 64px; }
+  .about-block { padding: 0 32px 67px; }
+  .about-block:first-of-type { padding: 67px 32px 80px; }
+  .about-h { font-size: 50px; line-height: 80px; }
+}
