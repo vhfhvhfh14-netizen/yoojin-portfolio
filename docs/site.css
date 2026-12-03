@@ -438,7 +438,8 @@ p, li, dd { text-wrap: pretty; }
 .about-sub p { font-size: 15px; font-weight: 500; line-height: 27px; text-wrap: pretty; }
 @media (min-width: 768px) {
   .page-about { padding-bottom: 64px; }
-  .about-block { padding: 0 32px 67px; }
-  .about-block:first-of-type { padding: 67px 32px 80px; }
+  .about-block { padding: 0 32px 110px; }
+  .about-block:first-of-type { padding: 67px 32px 110px; }
+  .about-block:last-of-type { padding-bottom: 100px; }
   .about-h { font-size: 50px; line-height: 80px; }
 }
