@@ -470,3 +470,9 @@ p, li, dd { text-wrap: pretty; }
 @media (min-width: 1024px) {
   .page.case-ds .exp-divider { padding-top: 49px; }
 }
+/* Save + DS pages: header specs box rounds 1px taller than Figma; pager caption text sits 44 below pager top (Figma) */
+@media (min-width: 1024px) {
+  .page.case-save .header + .sec { margin-top: 26px; }
+  .page.case-save .pager { margin-top: 2px; }
+  .page.case-save .pager-item .caption, .page.case-ds .pager-item .caption { padding-top: 3px; padding-bottom: 5px; }
+}
