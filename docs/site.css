@@ -459,3 +459,10 @@ p, li, dd { text-wrap: pretty; }
   .page-about .about-block, .page-about .foot { max-width: 1000px; }
   .page-about .about-block { padding-left: 16px; padding-right: 16px; }
 }
+
+/* Resume (Figma 1682:101122): text boxes round up like Figma — detail lines 25.2 (box ceil), intro 3 lines 89.25→90; long periods don't wrap */
+.resume-period { white-space: nowrap; }
+.resume-item .rw-d { line-height: 25.2px; padding-bottom: .8px; }
+.resume-item .rw-d:has(> li:nth-child(2)) { padding-bottom: .6px; }
+.resume-item .rw-d:has(> li:nth-child(3)) { padding-bottom: .4px; }
+@media (min-width: 768px) { .page-resume .header .lead { padding-bottom: .75px; } }
