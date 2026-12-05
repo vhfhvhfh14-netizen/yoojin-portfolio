@@ -476,3 +476,10 @@ p, li, dd { text-wrap: pretty; }
   .page.case-save .pager { margin-top: 2px; }
   .page.case-save .pager-item .caption, .page.case-ds .pager-item .caption { padding-top: 3px; padding-bottom: 5px; }
 }
+/* About (Figma 2026-12-05): blocks 2·3 pad top 40, last block bottom 110, dividers between blocks, title letter-spacing -1.92 */
+.page-about .about-block:not(:last-of-type) { border-bottom: 1px solid rgba(0,0,0,.1); }
+@media (min-width: 768px) {
+  .page-about .about-block + .about-block { padding-top: 40px; }
+  .page-about .about-block:last-of-type { padding-bottom: 110px; }
+  .page-about .about-h { letter-spacing: -1.92px; }
+}
