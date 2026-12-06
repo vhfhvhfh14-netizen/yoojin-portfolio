@@ -465,7 +465,7 @@ p, li, dd { text-wrap: pretty; }
 .resume-item .rw-d { line-height: 25.2px; padding-bottom: .8px; }
 .resume-item .rw-d:has(> li:nth-child(2)) { padding-bottom: .6px; }
 .resume-item .rw-d:has(> li:nth-child(3)) { padding-bottom: .4px; }
-@media (min-width: 768px) { .page-resume .header .lead { padding-bottom: .75px; } }
+@media (min-width: 768px) { .page-resume .header .lead { padding-bottom: .25px; } }
 /* Design system page (Figma 2112:51512): section starts 27 below header box, divider 121 tall */
 @media (min-width: 1024px) {
   .page.case-ds .exp-divider { padding-top: 49px; }
