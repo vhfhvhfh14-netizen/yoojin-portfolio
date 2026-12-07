@@ -498,3 +498,4 @@ p, li, dd { text-wrap: pretty; }
 /* DS 2026-12-07: Goal points 18px with 10px bar gap; token names in Roboto Mono */
 .sec .body .ds-points p.callout { font-size: 18px; padding-left: 10px; }
 .tok { font-family: "Roboto Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; }
+.case-ds .body-17 p { font-family: "Noto Sans KR", "Pretendard Variable", Pretendard, sans-serif; }
