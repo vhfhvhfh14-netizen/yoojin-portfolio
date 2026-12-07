@@ -499,3 +499,5 @@ p, li, dd { text-wrap: pretty; }
 .sec .body .ds-points p.callout { font-size: 18px; padding-left: 10px; }
 .tok { font-family: "Roboto Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; }
 .case-ds .body-17 p { font-family: "Noto Sans KR", "Pretendard Variable", Pretendard, sans-serif; }
+/* DS 2026-12-08: Color/Component duos end with 100px, Radius back to 150px */
+@media (min-width: 1024px) { .page.case-ds .sec-duo.sec-pb100 { padding-bottom: 100px; } }
