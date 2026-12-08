@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>위젯 탭으로 리뉴얼하여 위젯 제작 진입률 개선 — Yoojin Lee</title>
+<title>위젯 편집 화면 진입률을 높이기 위한 위젯 탭 리뉴얼 — Yoojin Lee</title>
 <meta name="description" content="포토위젯 제작 탭을 위젯 탭으로 리뉴얼한 케이스 스터디" />
 <meta name="robots" content="noindex, nofollow" />
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAARGVYSWZNTQAqAAAACAABh2kABAAAAAEAAAAaAAAAAAADoAEAAwAAAAEAAQAAoAIABAAAAAEAAAAgoAMABAAAAAEAAAAgAAAAAKyGYvMAAAHLaVRYdFhNTDpjb20uYWRvYmUueG1wAAAAAAA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJYTVAgQ29yZSA2LjAuMCI+CiAgIDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+CiAgICAgIDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiCiAgICAgICAgICAgIHhtbG5zOmV4aWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vZXhpZi8xLjAvIj4KICAgICAgICAgPGV4aWY6Q29sb3JTcGFjZT4xPC9leGlmOkNvbG9yU3BhY2U+CiAgICAgICAgIDxleGlmOlBpeGVsWERpbWVuc2lvbj4yODg8L2V4aWY6UGl4ZWxYRGltZW5zaW9uPgogICAgICAgICA8ZXhpZjpQaXhlbFlEaW1lbnNpb24+Mjg4PC9leGlmOlBpeGVsWURpbWVuc2lvbj4KICAgICAgPC9yZGY6RGVzY3JpcHRpb24+CiAgIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+CvHMQOEAAAJYSURBVFgJ7VVN6zFRFD9ey0vYkJeUSFbEzpaNDeEzKHsbKd/A1o6vgbJSysbGQlkoZSHExoIIOc8993lMM2b8/+pRNm7NzD3n/O49v3vmzG9UyAZ8cKg/mJun/hL4VuBbgY9XQKukA8fjEdbrNWg0GrBYLGCz2WSw7XYLhLvdbuDxeECn00kwp9MJNpsN99ntdjAYDJK4YJASPg62EEOhEJrNZozH48gSSSDL5RL9fj+PJ5NJWZzA/X6fx2mPbrcrWS82QGyI5/V6nSSaX41GQxzCcrksxDqdjiR2N3q9noBpt9t3t+z5lACdOhaL8U0CgQDudju+eDabodVq5f58Pi/b8O4QE3hGkrBPCVCw1WqhSqXiyWq1GrmwWCxy22Qy4Xg85j6l21sIsAbDTCbDE3q9XqRSGo1GbpdKJaW8gu8tBGi30WiErIN5Umoo6guXy4Wr1UpIpjR5lcCvOhCNRqFQKPCvZr/f82elUgGn08nn/31TYv/oWywW6HA4+OnD4TAeDodHiMx+tQKKQvR4KrfbzcWGhCUYDALrAwlkOBwC+0qABId9OTymVv9a3L84yU5PDFI7umjcn2JotVqFVCoFuVxOUL/BYMAhRIQO8HTIaqfguF6vGIlE+CvIZrMyRLPZ5DGWBFmFMJFIoF6v5z5GDC+Xi2zN3fGjDtxBRIBEiZ0GlcSHErDGFASKiGi1Wkyn00j989NQUfBpef4FCDKdToF+MEwFwefzKS6Zz+cwmUzgfD4D+1cAq5oiTux8iYB4wbvnr7Xqu7OK9vsS+FbgW4GPV+AP9In/NkX0ofMAAAAASUVORK5CYII=" />
@@ -23,9 +23,9 @@
 
   <header class="header text-col">
     <p class="caption">Photowidget</p>
-    <h1>위젯 탭으로 리뉴얼하여 <span class="nowrap">위젯 <br class="br-lg" />제작</span> <span class="nowrap">진입률 개선</span></h1>
+    <h1><span class="nowrap">위젯 편집</span> <span class="nowrap">화면 진입률을</span> <span class="nowrap">높이기 위한</span> <span class="nowrap">위젯 탭 리뉴얼</span></h1>
     <div class="body">
-      <p>포토위젯의 제작 탭은 위젯 제작 유도를 위해 출시했지만, 탭 진입률도 낮았고 진입한 사용자의 대부분이 위젯 만들기로 넘어가지 않았어요. 그래서 탭 진입률을 높여 위젯 제작으로 유도할 수 있도록 위젯 전용 탭으로 리뉴얼해, 탭 진입률을 약 1.3배, 위젯 제작 화면 진입률을 약 1.4배 높였어요. 저는 이 프로젝트에서 기획과 UX/UI 디자인, <span class="nowrap">개발·배포</span> 일정 관리를 주도했어요.</p>
+      <p>포토위젯의 제작 탭은 위젯 만들기를 유도하기 위해 출시했지만, 탭 진입률도 낮았고 진입한 사용자의 대부분이 위젯 만들기로 넘어가지 않았어요. 그래서 탭 진입률을 높여 위젯 제작을 유도하도록 위젯 전용 탭으로 리뉴얼해, 탭 진입률을 약 1.3배, 위젯 편집 화면 진입률을 약 1.9배 높였어요. 저는 이 프로젝트에서 기획과 UX/UI 디자인, <span class="nowrap">개발·배포</span> 일정 관리를 주도했어요.</p>
     </div>
     <dl class="specs">
       <div><dt>Period</dt><dd>2026.04 – 08</dd></div>
@@ -39,31 +39,31 @@
     <img class="shot" src="/yoojin-portfolio/assets/widget-tab/problem.jpg?v=4" width="1140" height="630" alt="제작 탭에 들어오는 사용자는 5.8%뿐이고, 들어온 사용자 중 60%는 위젯 만들기로 이동하지 않는 퍼널" />
     <div class="sec-text text-col">
       <p class="caption">Problem Definition</p>
-      <h2>기존 제작 탭은 위젯 제작을 유도하지 못했다</h2>
+      <h2>기존 제작 탭은 위젯 만들기를 유도하지 못했다</h2>
       <div class="body body-reg">
-        <p>3월 위젯 만들기 화면을 개편하면서, 위젯 제작을 유도하기 위한 별도의 공간으로 ‘제작 탭’을 함께 출시했어요. 그러나 출시 후 데이터를 확인한 결과, 제작 탭 진입률은 GNB 기준 5.8%에 그쳤고, 탭에 진입한 사용자 중 60%는 위젯 만들기 화면으로 이동하지 않았어요. 이를 통해 제작 탭으로의 유입이 적을 뿐 아니라, 탭 내에서도 위젯 제작을 충분히 유도하지 못하고 있음을 확인했어요.</p>
+        <p>3월 위젯 편집 화면을 개편하면서, 위젯 만들기를 유도하기 위한 별도의 공간으로 ‘제작 탭’을 함께 출시했어요. 그러나 출시 후 데이터를 확인한 결과, 제작 탭 진입률은 GNB 기준 5.8%에 그쳤고, 탭에 진입한 사용자 중 60%는 위젯 편집 화면으로 이동하지 않았어요. 이를 통해 제작 탭으로의 유입이 적을 뿐 아니라, 탭 내에서도 위젯 만들기를 충분히 유도하지 못하고 있음을 확인했어요.</p>
       </div>
     </div>
   </section>
 
   <section class="sec">
-    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/kpi.jpg?v=5" width="1140" height="376" alt="상위 목표와 KPI 01 유입, KPI 02 제작 시작 구조" />
+    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/kpi.jpg?v=6" width="1140" height="376" alt="상위 목표와 KPI 01 탭 유입, KPI 02 위젯 만들기 유도 구조" />
     <div class="sec-text text-col">
       <p class="caption">KPI</p>
-      <h2 class="h24">제작 탭 진입을 유도해 위젯 제작으로 이어지게 한다</h2>
+      <h2 class="h24">제작 탭 진입을 유도해 위젯 만들기로 이어지게 한다</h2>
       <div class="body body-reg">
-        <p>앞서 확인한 문제를 바탕으로 두 가지 KPI를 설정했어요. 첫 번째는 제작 탭 진입률을 높여 위젯 제작으로 이어질 수 있는 사용자 모수를 확대하는 것, 두 번째는 탭에 진입한 사용자가 위젯 제작을 시작하도록 유도해 편집 화면 진입률을 높이는 것이에요.</p>
+        <p>앞서 확인한 문제를 바탕으로 두 가지 KPI를 설정했어요. 첫 번째는 제작 탭 진입률을 높여 위젯 만들기로 이어질 수 있는 사용자 모수를 확대하는 것, 두 번째는 탭에 진입한 사용자가 위젯 만들기를 시작하도록 유도해 편집 화면 진입률을 높이는 것이에요.</p>
       </div>
     </div>
   </section>
 
   <section class="sec">
-    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/strategy.jpg?v=6" width="1140" height="630" alt="기존 제작 탭과 사용자 유형 두 가지: 만들고 싶은 위젯이 정해진 사용자는 편집 화면으로 빠르게 진입, 앱을 둘러보다 진입한 탐색 사용자는 위젯 콘텐츠를 탐색해 만들기 시작하도록 유도" />
+    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/strategy.jpg?v=7" width="1140" height="630" alt="As Is 제작 탭의 문제 두 가지(상단 레이아웃 변화의 효과 없음, 진입점이 늘어 탭의 의도가 불분명)와 To Be 사용자 유형 두 가지(만들고 싶은 위젯이 정해진 사용자는 편집 화면으로, 탐색 사용자는 위젯 콘텐츠 탐색 후 제작으로)" />
     <div class="sec-text text-col">
       <p class="caption">UX Strategy</p>
-      <h2>여러 사용자 시나리오를 반영한 제작 탭 재구성하기</h2>
+      <h2>여러 사용자 시나리오 기반으로 탭 재구성하기</h2>
       <div class="body body-reg">
-        <p>기존 제작 탭은 여러 기능의 진입점만 제공해, 위젯 제작을 충분히 유도하지 못했어요. 이를 해결하기 위해 제작 탭에 진입하는 사용자 시나리오를 두 유형으로 구분하고, 각 경험에 필요한 기능을 제공하고자 했어요. 하나는 위젯을 만들러 온 사용자가 편집 화면에 잘 진입하도록 하는 것, 다른 하나는 탭을 탐색하는 사용자가 위젯 콘텐츠를 발견해 제작으로 이어지게 하는 것이에요.</p>
+        <p>기존 제작 탭은 여러 기능의 진입점만 제공해, 위젯 만들기를 충분히 유도하지 못했어요. 이를 해결하기 위해 제작 탭에 진입하는 사용자 시나리오를 두 유형으로 구분하고, 각 경험에 필요한 기능을 제공하고자 했어요. 하나는 위젯을 만들러 온 사용자가 편집 화면에 잘 진입하도록 하는 것, 다른 하나는 탭을 탐색하는 사용자가 위젯 콘텐츠를 발견해 만들기로 이어지게 하는 것이에요.</p>
       </div>
     </div>
   </section>
@@ -88,23 +88,23 @@
     <img class="shot" src="/yoojin-portfolio/assets/widget-tab/ut.jpg?v=3" width="500" height="630" alt="UT 화면: 1차 시안의 위젯 만들기 진입점(1)과 더 많은 기능(2) 영역 표시. 신규 2, 기존 2 사용자를 대상으로 UT를 진행했어요." />
     <div class="sec-text">
       <p class="caption c23">Usability Test</p>
-      <h2>탬플릿은 긍정적이였지만, 제작 진입점이 잘 보이지 않았다</h2>
+      <h2>탬플릿에 대한 평가는 긍정적이었지만, 제작 진입점이 잘 보이지 않았다</h2>
       <div class="body body-reg">
-        <p>개선한 화면이 위젯 제작을 유도하는 지 확인하기 위해 UT를 진행했어요. 템플릿에 대한 평가는<br class="br-xl" /> 긍정적이었지만, 상단 위젯 만들기 진입점을 잘 찾지 못했어요. 또한 기존 사용자를 고려해 유지한<br class="br-xl" /> 타 진입점은 거의 사용하지 않았어요. <strong class="semi">여러 기능을 함께 배치한 화면 구성이 오히려<br class="br-xl" /> 시선을 분산시켜, 위젯 만들기 진입점에 대한 주목도를 낮췄다고 판단했어요.</strong><br /><br />이를 통해 위젯 제작 유도라는 핵심 목표를 달성하는 데 기존 접근성을 유지하는 것이 유의미한지 재검토하게 됐어요.</p>
+        <p>개선한 화면이 위젯 만들기를 유도하는지 확인하기 위해 UT를 진행했어요. 템플릿에 대한 평가는<br class="br-xl" /> 긍정적이었지만, 상단 위젯 만들기 진입점을 잘 찾지 못했어요. 또한 기존 사용자를 고려해 유지한<br class="br-xl" /> 타 진입점은 거의 사용하지 않았어요. <strong class="semi">여러 기능을 함께 배치한 화면 구성이 오히려<br class="br-xl" /> 시선을 분산시켜, 위젯 만들기 진입점에 대한 주목도를 낮췄다고 판단했어요.</strong><br /><br />이를 통해 위젯 만들기 유도라는 핵심 목표를 달성하는 데 기존 접근성을 유지하는 것이 유의미한지 재검토하게 됐어요.</p>
       </div>
     </div>
   </section>
 
   <section class="sec">
     <div class="shot-wrap">
-      <img class="shot" src="/yoojin-portfolio/assets/widget-tab/solution.jpg?v=6" width="1140" height="630" alt="기존 제작 탭(왼쪽)과 위젯 전용 탭으로 리뉴얼한 화면(오른쪽)" />
-      <video class="shot-video" src="/yoojin-portfolio/assets/widget-tab/video/solution.mp4" style="left:65.965%;top:14.524%;width:19.561%;height:76.984%;--r:26" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="shot" src="/yoojin-portfolio/assets/widget-tab/solution.jpg?v=7" width="1140" height="630" alt="As Is, 1차 시안, 최종 화면으로 이어진 제작 탭 변화와 최종 위젯 탭 인터랙션" />
+      <video class="shot-video" src="/yoojin-portfolio/assets/widget-tab/video/solution.mp4" style="left:69.123%;top:12.857%;width:19.561%;height:76.984%;--r:26" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
     </div>
     <div class="sec-text text-col">
       <p class="caption c23">Solution</p>
       <h2>탭의 역할이 명확하도록 위젯 전용 탭으로 리뉴얼하기</h2>
       <div class="body body-reg">
-        <p>위젯 제작 유도를 최우선 목표로 삼아, 위젯 외 기능의 진입점은 과감히 제거하고 제작 탭을 위젯 전용 탭으로 리뉴얼했어요. <br />이는 탭의 역할을 명확히 해 진입률을 높이기 위한 결정이었어요. 위젯 만들기 진입점을 플레이스홀더 형태로 변경하고, 최근에 만든 위젯을 함께 노출해 새 위젯을 만드는 영역임을 쉽게 인지하도록 설계했어요. 또한, 템플릿은 다양한 콘텐츠를 한눈에 볼 수 있도록 기존 태그별 구분을 세로 스크롤 방식으로 변경했어요.</p>
+        <p>위젯 만들기 유도를 최우선 목표로 삼아, 위젯 외 기능의 진입점은 과감히 제거하고 제작 탭을 위젯 전용 탭으로 리뉴얼했어요. <br />이는 탭의 역할을 명확히 해 진입률을 높이기 위한 결정이었어요. 위젯 만들기 진입점을 플레이스홀더 형태로 변경하고, 최근에 만든 위젯을 함께 노출해 새 위젯을 만드는 영역임을 쉽게 인지하도록 설계했어요. 또한, 템플릿은 다양한 콘텐츠를 한눈에 볼 수 있도록 기존 태그별 구분을 세로 스크롤 방식으로 변경했어요.</p>
       </div>
     </div>
   </section>
@@ -119,18 +119,18 @@
       <p class="caption c23">Solution</p>
       <h2>신규 사용자 대상으로 위젯 탭을 온보딩해 추후 자발적 진입 유도하기</h2>
       <div class="body body-reg">
-        <p>위젯 전용 탭으로 리뉴얼하면서 탭 진입률이 늘 것으로 기대했지만, 출시 후 지표는 달랐어요. 기존 사용자는 서비스에 익숙해<br class="br-lg" /> 스스로 위젯 탭에 진입한 반면, 신규 사용자의 진입률은 낮았어요. 이는 지표 문제를 넘어, 신규 사용자가 위젯 제작을 경험할<br class="br-lg" /> 기회도 놓치고 있다는 뜻이에요. 이를 해결하고자 가입 후 첫 1주일간 위젯 탭을 스타트 탭으로 노출해, 위젯 만들기를 직접<br class="br-lg" /> 경험하고 탭의 기능을 인지하여 이후에도 스스로 진입할 수 있도록 인앱 온보딩을 설계했어요.</p>
+        <p>위젯 전용 탭으로 리뉴얼하면서 탭 진입률이 늘 것으로 기대했지만, 출시 후 지표는 달랐어요. 기존 사용자는 서비스에 익숙해<br class="br-lg" /> 스스로 위젯 탭에 진입한 반면, 신규 사용자의 진입률은 낮았어요. 이는 지표 문제를 넘어, 신규 사용자가 위젯 만들기를 경험할<br class="br-lg" /> 기회도 놓치고 있다는 뜻이에요. 이를 해결하고자 가입 후 첫 1주일간 위젯 탭을 스타트 탭으로 노출해, 위젯 편집 기능을 직접<br class="br-lg" /> 경험하고 탭의 기능을 인지하여 이후에도 스스로 진입할 수 있도록 인앱 온보딩을 설계했어요.</p>
       </div>
     </div>
   </section>
 
   <section class="sec sec-results">
-    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/result.jpg?v=2" width="1140" height="526" alt="위젯 만들기 진입 사용자 이전 대비 약 1.9배, 위젯 탭 진입 이전 대비 약 1.3배, 배너 광고 노출 증가와 eCPM 상승으로 광고 매출 증가" />
+    <img class="shot" src="/yoojin-portfolio/assets/widget-tab/result.jpg?v=3" width="1140" height="526" alt="위젯 만들기 진입 진입률 이전 대비 약 1.9배, 위젯 탭 진입 이전 대비 약 1.3배, 위젯 탭 배너 노출량 증가로 eCPM 상승" />
     <div class="sec-text text-col">
       <p class="caption c23">Result</p>
       <h2>위젯 탭 진입률 상승으로 인해 전반적인 광고 매출이 증가했다</h2>
       <div class="body body-reg">
-        <p>위젯 탭 리뉴얼 이후 지표가 개선된 것을 확인할 수 있었어요. 특히 목표했던 위젯 탭(구 제작 탭) 진입률이 약 1.3배 상승했으며, 위젯 제작 화면 진입률이 약 1.4배 늘었어요. 또한 위젯 탭 진입률이 높아지면서 탭 내 배너 광고 노출량이 증가했고, 이로 인해 eCPM도 상승해 광고 매출 증가에 기여했어요.</p>
+        <p>위젯 탭 리뉴얼 이후 지표가 개선된 것을 확인할 수 있었어요. 특히 목표했던 위젯 탭(구 제작 탭) 진입률이 약 1.3배 상승했으며, 위젯 편집 화면 진입률이 약 1.9배 늘었어요. 이는 리뉴얼된 위젯 탭이 사용자에게 위젯 제작을 위한 공간으로 인식됐다는 점에서 긍정적인 결과로 해석할 수 있어요. 특히 이번 개선을 통해 유틸리티 서비스인 포토위젯은 탐색과 추천이 사용자 행동에 영향을 미친다는 인사이트를 얻을 수 있어 향후 개선 방향성에 대한 근거로 활용할 수 있게 되었어요.</p>
       </div>
     </div>
   </section>
