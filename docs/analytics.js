@@ -3,7 +3,7 @@
    주소 끝에 ?andebug 를 붙이면 보내는 기록을 콘솔에 보여준다. */
 (function () {
   var GA_ID = 'G-PDWW8HP976';     // 예: 'G-XXXXXXXXXX'
-  var CLARITY_ID = '';  // 예: 'abcd1234ef'
+  var CLARITY_ID = 'zqg1zy9yz1';  // 예: 'abcd1234ef'
 
   var qs = new URLSearchParams(location.search);
   var DEBUG = qs.has('andebug');
