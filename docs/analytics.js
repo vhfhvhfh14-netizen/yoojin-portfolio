@@ -2,12 +2,14 @@
    아래 두 ID를 채우면 켜지고, 비어 있으면 아무 일도 하지 않는다.
    주소 끝에 ?andebug 를 붙이면 보내는 기록을 콘솔에 보여준다. */
 (function () {
-  var GA_ID = '';       // 예: 'G-XXXXXXXXXX'
+  var GA_ID = 'G-PDWW8HP976';     // 예: 'G-XXXXXXXXXX'
   var CLARITY_ID = '';  // 예: 'abcd1234ef'
 
   var qs = new URLSearchParams(location.search);
   var DEBUG = qs.has('andebug');
   var log = window.__anLog = [];
+  /* 실제 사이트에서만 보낸다 (로컬 확인 기록이 섞이지 않게) */
+  if (location.hostname !== 'yoojinlee-uxui.github.io') { GA_ID = ''; CLARITY_ID = ''; }
   if (!GA_ID && !CLARITY_ID && !DEBUG) return;
 
   /* 도구 불러오기 */
