@@ -411,7 +411,7 @@ p, li, dd { text-wrap: pretty; }
 }
 /* Case sections at desktop: Figma Script = Title(caption +11 + h2) +27 + body; image +40 text; text box heights per Figma */
 @media (min-width: 1024px) {
-  .page.case-editor .header + .sec { margin-top: 103px; }
+  .page.case-editor .header + .sec { margin-top: 29px; }
   .page.case-editor .sec .sec-text, .page.case-save .sec .sec-text { padding-top: 40px; }
   .page.case-editor .sec.split .sec-text, .page.case-save .sec.split .sec-text { padding-top: 0; }
   .page.case-editor .sec-text .caption, .page.case-save .sec-text .caption,
