@@ -212,6 +212,7 @@ a.card:hover .ph { opacity: .75; }
 .outcome-list .desc { margin-top: 8px; color: rgba(33,33,33,.8); }
 .sec .body p.sp27 { margin-top: 27px; }
 .sec .body p.sp27 strong { font-weight: 700; }
+.sec .body p.sp27 strong.semi { font-weight: 600; }
 .lesson-item { display: block; }
 .sec .body .lesson-item p { margin: 0; }
 .lesson-title { font-size: 20px; font-weight: 600; line-height: 1.5; }
