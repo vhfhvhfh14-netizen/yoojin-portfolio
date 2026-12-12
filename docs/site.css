@@ -393,7 +393,7 @@ p, li, dd { text-wrap: pretty; }
 .rw-t { font-size: 15px; font-weight: 500; line-height: 27px; }
 .rw-s { font-size: 13px; font-weight: 400; line-height: 18.2px; color: rgba(33,33,33,.5); }
 .resume-item .rw-s + .rw-d { margin-top: 6px; }
-.resume-item .rw-d { list-style: none; padding-left: 0; margin-top: 2px; font-size: 14px; font-weight: 400; line-height: 25.5px; color: rgba(33,33,33,.68); }
+.resume-item .rw-d { list-style: none; padding-left: 0; margin-top: 2px; font-size: 14px; font-weight: 400; line-height: 25.5px; color: rgba(33,33,33,.9); }
 .rw-d li { position: relative; padding-left: 21px; margin: 0 !important; }
 .rw-d li::before { content: ""; position: absolute; left: 8px; top: 11px; width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
 .resume-compact .resume-list { padding: 32px 0 40px; }

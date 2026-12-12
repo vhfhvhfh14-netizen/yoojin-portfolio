@@ -16,9 +16,9 @@ stream
       xmlns:pdfuaid="http://www.aiim.org/pdfua/ns/id/">
       <xmp:CreatorTool>Figma</xmp:CreatorTool>
       <pdf:Producer>Figma</pdf:Producer>
-      <xmp:CreateDate>2026-12-12T15:47:54Z</xmp:CreateDate>
-      <xmp:ModifyDate>2026-12-12T15:47:54Z</xmp:ModifyDate>
-      <xmp:MetadataDate>2026-12-12T15:47:54Z</xmp:MetadataDate>
+      <xmp:CreateDate>2026-12-12T16:02:09Z</xmp:CreateDate>
+      <xmp:ModifyDate>2026-12-12T16:02:09Z</xmp:ModifyDate>
+      <xmp:MetadataDate>2026-12-12T16:02:09Z</xmp:MetadataDate>
       <dc:title>
         <rdf:Alt>
           <rdf:li xml:lang="x-default">정리</rdf:li>
@@ -6928,18 +6928,18 @@ endobj
                    /E15 << /ca 0.850000 >>
                    /E14 << /ca 0.500000 >>
                    /E12 << /ca 0.500000 >>
-                   /E13 << /ca 0.720000 >>
+                   /E13 << /ca 0.900000 >>
                    /E6 << /ca 0.500000 >>
                    /E19 << /ca 0.800000 >>
-                   /E7 << /ca 0.720000 >>
+                   /E7 << /ca 0.900000 >>
                    /E18 << /ca 0.700000 >>
-                   /E11 << /ca 0.720000 >>
+                   /E11 << /ca 0.900000 >>
                    /E1 << /ca 0.150000 >>
                    /E8 << /ca 0.500000 >>
                    /E16 << /ca 0.750000 >>
                    /E2 << /ca 0.600000 >>
-                   /E5 << /ca 0.720000 >>
-                   /E9 << /ca 0.720000 >>
+                   /E5 << /ca 0.900000 >>
+                   /E9 << /ca 0.900000 >>
                    /E4 << /ca 0.500000 >>
                    /E3 << /ca 0.700000 >>
                    /E10 << /ca 0.500000 >>
@@ -13480,22 +13480,22 @@ endobj
               /F1 1978 0 R
            >>
      /ExtGState << /E17 << /ca 0.700000 >>
-                   /E15 << /ca 0.720000 >>
-                   /E14 << /ca 0.720000 >>
+                   /E15 << /ca 0.900000 >>
+                   /E14 << /ca 0.900000 >>
                    /E12 << /ca 0.600000 >>
                    /E7 << /ca 0.700000 >>
                    /E18 << /ca 0.800000 >>
-                   /E11 << /ca 0.720000 >>
+                   /E11 << /ca 0.900000 >>
                    /E1 << /ca 0.150000 >>
                    /E8 << /ca 0.500000 >>
                    /E6 << /ca 0.600000 >>
                    /E13 << /ca 0.700000 >>
-                   /E16 << /ca 0.720000 >>
+                   /E16 << /ca 0.900000 >>
                    /E2 << /ca 0.500000 >>
-                   /E5 << /ca 0.720000 >>
-                   /E9 << /ca 0.720000 >>
+                   /E5 << /ca 0.900000 >>
+                   /E9 << /ca 0.900000 >>
                    /E4 << /ca 0.500000 >>
-                   /E3 << /ca 0.720000 >>
+                   /E3 << /ca 0.900000 >>
                    /E10 << /ca 0.500000 >>
                 >>
      /ColorSpace << /C1 1047 0 R >>
@@ -18852,9 +18852,9 @@ endobj
 endobj
 
 2630 0 obj
-  << /ModDate (D\07220261212154754Z)
+  << /ModDate (D\07220261212160209Z)
      /Producer (Figma)
-     /CreationDate (D\07220261212154754Z)
+     /CreationDate (D\07220261212160209Z)
      /Creator (Figma)
      /Title <FEFFC815B9AC>
   >>
