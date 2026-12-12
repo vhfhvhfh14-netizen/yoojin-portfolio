@@ -10,6 +10,18 @@
   var log = window.__anLog = [];
   /* 실제 사이트에서만 보낸다 (로컬 확인 기록이 섞이지 않게) */
   if (location.hostname !== 'yoojinlee-uxui.github.io') { GA_ID = ''; CLARITY_ID = ''; }
+
+  /* 내 기기 제외: ?notrack=1 로 한 번 열면 이 브라우저 방문은 기록하지 않는다 (?notrack=0 으로 해제) */
+  var OPT = 'an_optout', optedOut = false;
+  try {
+    var nt = qs.get('notrack');
+    if (nt === '1') { localStorage.setItem(OPT, '1'); alert('이 기기(브라우저)의 방문은 이제 기록되지 않아요.'); }
+    if (nt === '0') { localStorage.removeItem(OPT); alert('이 기기(브라우저)의 방문을 다시 기록해요.'); }
+    optedOut = localStorage.getItem(OPT) === '1';
+  } catch (e) {}
+  window.__anOptOut = optedOut;
+  if (optedOut) { GA_ID = ''; CLARITY_ID = ''; }
+
   if (!GA_ID && !CLARITY_ID && !DEBUG) return;
 
   /* 도구 불러오기 */
